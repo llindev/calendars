@@ -597,199 +597,213 @@ LAST-MODIFIED:20201009T223235Z
 LOCATION:Monterey Park\, CA
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:☀️ 46°/67°
+SUMMARY:☀️ 47°/72°
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-DTSTAMP:20201109T124453Z
+DTSTAMP:20200210T033325Z
 UID:2026-12-08@weather-monterey-park.calendars
 DESCRIPTION:☀️ Sky is clear\n\n🌅 Sunrise 6:45 and sets 16:43\n\n⚡
- ️ Pressure 30.27 in\n\n💧 Humidity 45%\n\n💨 Wind speed up to 3 mph
+ ️ Pressure 30.27 in\n\n💧 Humidity 41%\n\n💨 Wind speed up to 4 mph
  \n🚩 from NNE ↓\n\nView full weather report https://openweathermap.org
  /city/5374406\n\n🙌 Thanks for using Weather in Your Calendar\, please c
  onsider supporting https://weather-in-calendar.com
-LAST-MODIFIED:20201109T124453Z
+LAST-MODIFIED:20200210T033325Z
 LOCATION:Monterey Park\, CA
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:☀️ 44°/68°
+SUMMARY:☀️ 49°/69°
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-DTSTAMP:20201129T181930Z
+DTSTAMP:20200929T154658Z
 UID:2026-12-09@weather-monterey-park.calendars
 DESCRIPTION:☀️ Sky is clear\n\n🌅 Sunrise 6:46 and sets 16:43\n\n⚡
- ️ Pressure 30.33 in\n\n💧 Humidity 49%\n\n💨 Wind speed up to 4 mph
+ ️ Pressure 30.33 in\n\n💧 Humidity 47%\n\n💨 Wind speed up to 3 mph
  \n🚩 from NNE ↓\n\nView full weather report https://openweathermap.org
  /city/5374406\n\n🙌 Thanks for using Weather in Your Calendar\, please c
  onsider supporting https://weather-in-calendar.com
-LAST-MODIFIED:20201129T181930Z
+LAST-MODIFIED:20200929T154658Z
 LOCATION:Monterey Park\, CA
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:☀️ 46°/72°
+SUMMARY:☀️ 47°/73°
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-DTSTAMP:20200426T024724Z
+DTSTAMP:20201225T001105Z
 UID:2026-12-10@weather-monterey-park.calendars
 DESCRIPTION:☀️ Sky is clear\n\n🌅 Sunrise 6:47 and sets 16:43\n\n⚡
- ️ Pressure 30.21 in\n\n💧 Humidity 37%\n\n💨 Wind speed up to 2 mph
+ ️ Pressure 30.21 in\n\n💧 Humidity 38%\n\n💨 Wind speed up to 2 mph
  \n🚩 from NNE ↓\n\nView full weather report https://openweathermap.org
  /city/5374406\n\n🙌 Thanks for using Weather in Your Calendar\, please c
  onsider supporting https://weather-in-calendar.com
-LAST-MODIFIED:20200426T024724Z
+LAST-MODIFIED:20201225T001105Z
 LOCATION:Monterey Park\, CA
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:☁️ 53°/65°
+SUMMARY:☀️ 54°/66°
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-DTSTAMP:20200319T055352Z
+DTSTAMP:20200416T053244Z
 UID:2026-12-11@weather-monterey-park.calendars
-DESCRIPTION:☁️ Scattered clouds\n\n🌅 Sunrise 6:48 and sets 16:43\n
- \n⚡️ Pressure 30 in\n\n💧 Humidity 51%\n\n💨 Wind speed up to 2 mp
- h\n🚩 from SSE ↑\n\nView full weather report https://openweathermap.or
- g/city/5374406\n\n🙌 Thanks for using Weather in Your Calendar\, please 
- consider supporting https://weather-in-calendar.com
-LAST-MODIFIED:20200319T055352Z
+DESCRIPTION:☀️ Sky is clear\n\n🌅 Sunrise 6:48 and sets 16:43\n\n⚡
+ ️ Pressure 30 in\n\n💧 Humidity 44%\n\n💨 Wind speed up to 2 mph\n
+ 🚩 from ESE ↖\n\nView full weather report https://openweathermap.org/c
+ ity/5374406\n\n🙌 Thanks for using Weather in Your Calendar\, please con
+ sider supporting https://weather-in-calendar.com
+LAST-MODIFIED:20200416T053244Z
 LOCATION:Monterey Park\, CA
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🌤️ 51°/65°
+SUMMARY:🌤️ 49°/62°
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-DTSTAMP:20200120T111753Z
+DTSTAMP:20201021T162514Z
 UID:2026-12-12@weather-monterey-park.calendars
 DESCRIPTION:🌤️ Few clouds\n\n🌅 Sunrise 6:48 and sets 16:43\n\n⚡
- ️ Pressure 29.97 in\n\n💧 Humidity 63%\n\n💨 Wind speed up to 6 mph
+ ️ Pressure 29.91 in\n\n💧 Humidity 64%\n\n💨 Wind speed up to 3 mph
  \n🚩 from N ↓\n\nView full weather report https://openweathermap.org/c
  ity/5374406\n\n🙌 Thanks for using Weather in Your Calendar\, please con
  sider supporting https://weather-in-calendar.com
-LAST-MODIFIED:20200120T111753Z
+LAST-MODIFIED:20201021T162514Z
 LOCATION:Monterey Park\, CA
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:☀️ 52°/63°
+SUMMARY:☀️ 45°/66°
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-DTSTAMP:20200408T104016Z
+DTSTAMP:20200127T013054Z
 UID:2026-12-13@weather-monterey-park.calendars
 DESCRIPTION:☀️ Sky is clear\n\n🌅 Sunrise 6:49 and sets 16:44\n\n⚡
- ️ Pressure 30.12 in\n\n💧 Humidity 10%\n\n💨 Wind speed up to 5 mph
- \n🚩 from N ↓\n\nView full weather report https://openweathermap.org/c
- ity/5374406\n\n🙌 Thanks for using Weather in Your Calendar\, please con
- sider supporting https://weather-in-calendar.com
-LAST-MODIFIED:20200408T104016Z
+ ️ Pressure 30.12 in\n\n💧 Humidity 42%\n\n💨 Wind speed up to 4 mph
+ \n🚩 from NNE ↓\n\nView full weather report https://openweathermap.org
+ /city/5374406\n\n🙌 Thanks for using Weather in Your Calendar\, please c
+ onsider supporting https://weather-in-calendar.com
+LAST-MODIFIED:20200127T013054Z
 LOCATION:Monterey Park\, CA
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:☀️ 52°/65°
+SUMMARY:☀️ 57°/70°
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
-DTSTAMP:20200401T143946Z
+DTSTAMP:20200505T100129Z
 UID:2026-12-14@weather-monterey-park.calendars
 DESCRIPTION:☀️ Sky is clear\n\n🌅 Sunrise 6:50 and sets 16:44\n\n⚡
- ️ Pressure 30.24 in\n\n💧 Humidity 10%\n\n💨 Wind speed up to 4 mph
+ ️ Pressure 30.12 in\n\n💧 Humidity 13%\n\n💨 Wind speed up to 6 mph
  \n🚩 from SW ↗\n\nView full weather report https://openweathermap.org/
  city/5374406\n\n🙌 Thanks for using Weather in Your Calendar\, please co
  nsider supporting https://weather-in-calendar.com
-LAST-MODIFIED:20200401T143946Z
+LAST-MODIFIED:20200505T100129Z
 LOCATION:Monterey Park\, CA
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:☀️ 55°/69°
+SUMMARY:☁️ 59°/70°
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-DTSTAMP:20200613T154311Z
+DTSTAMP:20200131T210439Z
 UID:2026-12-15@weather-monterey-park.calendars
-DESCRIPTION:☀️ Sky is clear\n\n🌅 Sunrise 6:50 and sets 16:44\n\n⚡
- ️ Pressure 30.09 in\n\n💧 Humidity 12%\n\n💨 Wind speed up to 4 mph
- \n🚩 from N ↓\n\nView full weather report https://openweathermap.org/c
- ity/5374406\n\n🙌 Thanks for using Weather in Your Calendar\, please con
- sider supporting https://weather-in-calendar.com
-LAST-MODIFIED:20200613T154311Z
+DESCRIPTION:☁️ Broken clouds\n\n🌅 Sunrise 6:50 and sets 16:44\n\n
+ ⚡️ Pressure 30.06 in\n\n💧 Humidity 19%\n\n💨 Wind speed up to 2 m
+ ph\n🚩 from SW ↗\n\nView full weather report https://openweathermap.or
+ g/city/5374406\n\n🙌 Thanks for using Weather in Your Calendar\, please 
+ consider supporting https://weather-in-calendar.com
+LAST-MODIFIED:20200131T210439Z
 LOCATION:Monterey Park\, CA
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:☀️ 58°/73°
+SUMMARY:☁️ 60°/71°
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-DTSTAMP:20200106T221653Z
+DTSTAMP:20201205T191858Z
 UID:2026-12-16@weather-monterey-park.calendars
-DESCRIPTION:☀️ Sky is clear\n\n🌅 Sunrise 6:51 and sets 16:44\n\n⚡
- ️ Pressure 30.12 in\n\n💧 Humidity 15%\n\n💨 Wind speed up to 4 mph
- \n🚩 from NNE ↓\n\nView full weather report https://openweathermap.org
- /city/5374406\n\n🙌 Thanks for using Weather in Your Calendar\, please c
- onsider supporting https://weather-in-calendar.com
-LAST-MODIFIED:20200106T221653Z
+DESCRIPTION:☁️ Overcast clouds\n\n🌅 Sunrise 6:51 and sets 16:44\n\n
+ ⚡️ Pressure 30.09 in\n\n💧 Humidity 16%\n\n💨 Wind speed up to 3 m
+ ph\n🚩 from SW ↗\n\nView full weather report https://openweathermap.or
+ g/city/5374406\n\n🙌 Thanks for using Weather in Your Calendar\, please 
+ consider supporting https://weather-in-calendar.com
+LAST-MODIFIED:20201205T191858Z
 LOCATION:Monterey Park\, CA
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:☀️ 60°/71°
+SUMMARY:☁️ 60°/72°
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20201007T140700Z
+DTSTAMP:20200219T075751Z
 UID:2026-12-17@weather-monterey-park.calendars
-DESCRIPTION:☀️ Sky is clear\n\n🌅 Sunrise 6:52 and sets 16:45\n\n⚡
- ️ Pressure 30.09 in\n\n💧 Humidity 16%\n\n💨 Wind speed up to 3 mph
- \n🚩 from SSW ↑\n\nView full weather report https://openweathermap.org
- /city/5374406\n\n🙌 Thanks for using Weather in Your Calendar\, please c
- onsider supporting https://weather-in-calendar.com
-LAST-MODIFIED:20201007T140700Z
+DESCRIPTION:☁️ Scattered clouds\n\n🌅 Sunrise 6:52 and sets 16:45\n
+ \n⚡️ Pressure 30.12 in\n\n💧 Humidity 15%\n\n💨 Wind speed up to 3
+  mph\n🚩 from SW ↗\n\nView full weather report https://openweathermap.
+ org/city/5374406\n\n🙌 Thanks for using Weather in Your Calendar\, pleas
+ e consider supporting https://weather-in-calendar.com
+LAST-MODIFIED:20200219T075751Z
 LOCATION:Monterey Park\, CA
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🌦️ 56°/65°
+SUMMARY:☁️ 61°/72°
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-DTSTAMP:20200416T075910Z
+DTSTAMP:20200309T110243Z
 UID:2026-12-18@weather-monterey-park.calendars
-DESCRIPTION:🌦️ Light rain\n\n🌅 Sunrise 6:52 and sets 16:45\n\n⚡
- ️ Pressure 30.06 in\n\n💧 Humidity 59%\n\n💨 Wind speed up to 10 mph
- \n🚩 from W →\n\nView full weather report https://openweathermap.org/c
- ity/5374406\n\n🙌 Thanks for using Weather in Your Calendar\, please con
- sider supporting https://weather-in-calendar.com
-LAST-MODIFIED:20200416T075910Z
+DESCRIPTION:☁️ Scattered clouds\n\n🌅 Sunrise 6:52 and sets 16:45\n
+ \n⚡️ Pressure 30.15 in\n\n💧 Humidity 18%\n\n💨 Wind speed up to 2
+  mph\n🚩 from N ↓\n\nView full weather report https://openweathermap.o
+ rg/city/5374406\n\n🙌 Thanks for using Weather in Your Calendar\, please
+  consider supporting https://weather-in-calendar.com
+LAST-MODIFIED:20200309T110243Z
 LOCATION:Monterey Park\, CA
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:☁️ 56°/64°
+SUMMARY:☀️ 61°/74°
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-DTSTAMP:20201119T014624Z
+DTSTAMP:20200212T051655Z
 UID:2026-12-19@weather-monterey-park.calendars
-DESCRIPTION:☁️ Broken clouds\n\n🌅 Sunrise 6:53 and sets 16:46\n\n
- ⚡️ Pressure 30.12 in\n\n💧 Humidity 41%\n\n💨 Wind speed up to 6 m
- ph\n🚩 from ESE ←\n\nView full weather report https://openweathermap.o
- rg/city/5374406\n\n🙌 Thanks for using Weather in Your Calendar\, please
-  consider supporting https://weather-in-calendar.com
-LAST-MODIFIED:20201119T014624Z
-LOCATION:Monterey Park\, CA
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🌦️ 51°/58°
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-DTSTAMP:20200830T172707Z
-UID:2026-12-20@weather-monterey-park.calendars
-DESCRIPTION:🌦️ Moderate rain\n\n🌅 Sunrise 6:53 and sets 16:46\n\n
- ⚡️ Pressure 29.94 in\n\n💧 Humidity 69%\n\n💨 Wind speed up to 17 
- mph\n🚩 from SW ↗\n\nView full weather report https://openweathermap.o
- rg/city/5374406\n\n🙌 Thanks for using Weather in Your Calendar\, please
-  consider supporting https://weather-in-calendar.com
-LAST-MODIFIED:20200830T172707Z
-LOCATION:Monterey Park\, CA
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:☀️ 48°/56°
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-DTSTAMP:20200601T030459Z
-UID:2026-12-21@weather-monterey-park.calendars
-DESCRIPTION:☀️ Sky is clear\n\n🌅 Sunrise 6:54 and sets 16:47\n\n⚡
- ️ Pressure 29.85 in\n\n💧 Humidity 37%\n\n💨 Wind speed up to 15 mph
- \n🚩 from NNW ↘\n\nView full weather report https://openweathermap.org
+DESCRIPTION:☀️ Sky is clear\n\n🌅 Sunrise 6:53 and sets 16:46\n\n⚡
+ ️ Pressure 30.03 in\n\n💧 Humidity 21%\n\n💨 Wind speed up to 3 mph
+ \n🚩 from WSW →\n\nView full weather report https://openweathermap.org
  /city/5374406\n\n🙌 Thanks for using Weather in Your Calendar\, please c
  onsider supporting https://weather-in-calendar.com
-LAST-MODIFIED:20200601T030459Z
+LAST-MODIFIED:20200212T051655Z
+LOCATION:Monterey Park\, CA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:☀️ 62°/75°
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+DTSTAMP:20200131T013237Z
+UID:2026-12-20@weather-monterey-park.calendars
+DESCRIPTION:☀️ Sky is clear\n\n🌅 Sunrise 6:53 and sets 16:46\n\n⚡
+ ️ Pressure 30.03 in\n\n💧 Humidity 16%\n\n💨 Wind speed up to 4 mph
+ \n🚩 from WSW ↗\n\nView full weather report https://openweathermap.org
+ /city/5374406\n\n🙌 Thanks for using Weather in Your Calendar\, please c
+ onsider supporting https://weather-in-calendar.com
+LAST-MODIFIED:20200131T013237Z
+LOCATION:Monterey Park\, CA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:☀️ 62°/72°
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+DTSTAMP:20200731T062156Z
+UID:2026-12-21@weather-monterey-park.calendars
+DESCRIPTION:☀️ Sky is clear\n\n🌅 Sunrise 6:54 and sets 16:47\n\n⚡
+ ️ Pressure 30.09 in\n\n💧 Humidity 22%\n\n💨 Wind speed up to 4 mph
+ \n🚩 from SSE ↑\n\nView full weather report https://openweathermap.org
+ /city/5374406\n\n🙌 Thanks for using Weather in Your Calendar\, please c
+ onsider supporting https://weather-in-calendar.com
+LAST-MODIFIED:20200731T062156Z
+LOCATION:Monterey Park\, CA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌦️ 59°/65°
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+DTSTAMP:20200205T141331Z
+UID:2026-12-22@weather-monterey-park.calendars
+DESCRIPTION:🌦️ Light rain\n\n🌅 Sunrise 6:54 and sets 16:47\n\n⚡
+ ️ Pressure 29.91 in\n\n💧 Humidity 51%\n\n💨 Wind speed up to 6 mph
+ \n🚩 from SE ↖\n\nView full weather report https://openweathermap.org/
+ city/5374406\n\n🙌 Thanks for using Weather in Your Calendar\, please co
+ nsider supporting https://weather-in-calendar.com
+LAST-MODIFIED:20200205T141331Z
 LOCATION:Monterey Park\, CA
 END:VEVENT
 END:VCALENDAR
